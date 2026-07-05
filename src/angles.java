@@ -12,6 +12,7 @@ public class angles {
             {
                 System.out.print(a+ " "); //i,j,*,-,@,a
                 a++; //++,--,
+
             }
             System.out.println();
         }
